@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Zeba Mumtaz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="logo-center"><a href="index.html" class="logo">Zeba Mumtaz</a></div>
+            <h2>Welcome Back!</h2>
+            <p class="auth-subtitle">Log in to manage your classes and progress.</p>
+
+            <form class="auth-form">
+                <div class="form-group">
+                    <label for="email-login">Email Address</label>
+                    <input type="email" id="email-login" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password-login">Password</label>
+                    <input type="password" id="password-login" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group-flex">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="remember-me">
+                        <label for="remember-me">Remember Me</label>
+                    </div>
+                    <a href="#" class="link-primary">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full-width">Login</button>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account? <a href="signup.html" class="link-primary">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
